@@ -1,0 +1,22 @@
+# Demo assets (อาจมีไฟล์ใหญ่ๆ ที่ไม่ต้องการขึ้น GitHub)
+demo_assets/*.mp4
+demo_assets/*.mov
+demo_assets/*.zip
+demo_assets/screenshots/
+
+# ไฟล์ส่วนตัว / Credentials
+*credentials*
+*secret*
+*.env
+*_admin_*
+webapp_admin_credentials.txt
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
